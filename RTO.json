@@ -7,217 +7,6 @@
  "verified": null,
  "derived": false,
  "variant_of": null,
- "pins": [
-  {
-   "pin": "1",
-   "signal": "MIC IN",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "10",
-   "signal": "LINE",
-   "kind": "in",
-   "pair": "A2",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "11",
-   "signal": "FADER RETURN",
-   "kind": "in",
-   "pair": "B4",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "12",
-   "signal": "CHON OUT   OUT",
-   "kind": "out",
-   "pair": "B3",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "13",
-   "signal": "INSERT RETURN",
-   "kind": "in",
-   "pair": "B2",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "14",
-   "signal": "INSERT SEND",
-   "kind": "out",
-   "pair": "B1",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "16",
-   "signal": "RIGHT OUT",
-   "kind": "out",
-   "pair": "A3",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "18",
-   "signal": "COMMON",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "19",
-   "signal": "-25 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "20",
-   "signal": "COMMON",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "21",
-   "signal": "+25 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "A",
-   "signal": "MIC IN",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "L",
-   "signal": "LINE",
-   "kind": "in",
-   "pair": "A2",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "M",
-   "signal": "FADER RETURN",
-   "kind": "in",
-   "pair": "B4",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "N",
-   "signal": "CHON OUT   OUT",
-   "kind": "out",
-   "pair": "B3",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "P",
-   "signal": "INSERT RETURN",
-   "kind": "in",
-   "pair": "B2",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "R",
-   "signal": "INSERT SEND",
-   "kind": "out",
-   "pair": "B1",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "T",
-   "signal": "RIGHT OUT",
-   "kind": "out",
-   "pair": "A3",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "Y",
-   "signal": "+24 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M461M/M461M.rto144.json",
-   "page": 1
-  }
- ],
  "straps": [
   {
    "function": "CH ON LAMP",
@@ -299,5 +88,186 @@
  ],
  "sources": [
   "Engineering/RTO-144/M461M/M461M.rto144.json"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "",
+   "pin": "1",
+   "signal": "Mic In",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "10",
+   "signal": "Line",
+   "kind": "out",
+   "port": "A2",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "11",
+   "signal": "Fader Return",
+   "kind": "in",
+   "port": "B4",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "12",
+   "signal": "CHON OUT - OUT",
+   "kind": "out",
+   "port": "B3",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "13",
+   "signal": "Insert Return",
+   "kind": "insert_return",
+   "port": "B2",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "14",
+   "signal": "Insert Send",
+   "kind": "insert_send",
+   "port": "B1",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "16",
+   "signal": "Right OUT",
+   "kind": "out",
+   "port": "A3",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "18",
+   "signal": "COMMON",
+   "kind": "ground",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "19",
+   "signal": "VEE-AUDIO -25 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "20",
+   "signal": "COMMON",
+   "kind": "ground",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "21",
+   "signal": "VCC-AUDIO +25 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "A",
+   "signal": "Mic In",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "L",
+   "signal": "Line",
+   "kind": "out",
+   "port": "A2",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "M",
+   "signal": "Fader Return",
+   "kind": "in",
+   "port": "B4",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "N",
+   "signal": "CHON OUT - OUT",
+   "kind": "out",
+   "port": "B3",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "P",
+   "signal": "Insert Return",
+   "kind": "insert_return",
+   "port": "B2",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "R",
+   "signal": "Insert Send",
+   "kind": "insert_send",
+   "port": "B1",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "T",
+   "signal": "Right OUT",
+   "kind": "out",
+   "port": "A3",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "W",
+   "signal": "JMP.Z.W",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "X",
+   "signal": "JMP.X.18",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "Y",
+   "signal": "VCC-LAMP +24 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "Z",
+   "signal": "JMP.Z.W",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M461M/M461M.rto144.json"
+ }
 }
