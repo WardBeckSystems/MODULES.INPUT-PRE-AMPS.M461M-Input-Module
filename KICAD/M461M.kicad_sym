@@ -9,7 +9,7 @@
     (property "Manufacturer" "Ward-Beck Systems Ltd." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Category" "INPUT-PRE-AMPS" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Connector" "RTO-144" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M461M/M461M.rto144.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461M-Input-Module/PINOUTS/M461M.rto144.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "M461M_0_1"
       (rectangle (start -20.32 30.48) (end 20.32 -30.48) (stroke (width 0.254) (type default) (color 46 107 52 1)) (fill (type color) (color 230 242 230 1)))
     )
