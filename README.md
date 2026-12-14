@@ -16,6 +16,8 @@ Ward-Beck Systems M461M, 1975|8. Wiki page: [M461M on WBSps.ca](https://wardbeck
 
 **On the WBSps forum (2006|39 - 2014|47):** [4 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 <!-- /module data -->
 
 ## Mechanical
