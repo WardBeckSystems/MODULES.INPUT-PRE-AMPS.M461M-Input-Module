@@ -26,12 +26,12 @@ This rack is a great candidate to install a second mic preamp, or an alternate E
   
 These came out of a working television station console, and were maintained by technicians their whole lives.  Serial numbers date these to having been made in 1977.  Free shipping in Lower 48 as well!
 
-![M461M - Input Module - 37043812 - 01.jpg](<M461M - Input Module - 37043812 - 01.jpg>)
-![M461M - Input Module - 37043812 - 02.jpg](<M461M - Input Module - 37043812 - 02.jpg>)
-![M461M - Input Module - 37043812 - 03.jpg](<M461M - Input Module - 37043812 - 03.jpg>)
-![M461M - Input Module - 37043812 - 04.jpg](<M461M - Input Module - 37043812 - 04.jpg>)
-![M461M - Input Module - 37043812 - 05.jpg](<M461M - Input Module - 37043812 - 05.jpg>)
-![M461M - Input Module - 37043812 - 06.jpg](<M461M - Input Module - 37043812 - 06.jpg>)
-![M461M - Input Module - 37043812 - 07.jpg](<M461M - Input Module - 37043812 - 07.jpg>)
-![M461M - Input Module - 37043812 - 08.jpg](<M461M - Input Module - 37043812 - 08.jpg>)
-![M461M - Input Module - 37043812 - 09.jpg](<M461M - Input Module - 37043812 - 09.jpg>)
+![M461M - Input Module - 37043812 - 01.jpg](<37043812 - 01.jpg>)
+![M461M - Input Module - 37043812 - 02.jpg](<37043812 - 02.jpg>)
+![M461M - Input Module - 37043812 - 03.jpg](<37043812 - 03.jpg>)
+![M461M - Input Module - 37043812 - 04.jpg](<37043812 - 04.jpg>)
+![M461M - Input Module - 37043812 - 05.jpg](<37043812 - 05.jpg>)
+![M461M - Input Module - 37043812 - 06.jpg](<37043812 - 06.jpg>)
+![M461M - Input Module - 37043812 - 07.jpg](<37043812 - 07.jpg>)
+![M461M - Input Module - 37043812 - 08.jpg](<37043812 - 08.jpg>)
+![M461M - Input Module - 37043812 - 09.jpg](<37043812 - 09.jpg>)

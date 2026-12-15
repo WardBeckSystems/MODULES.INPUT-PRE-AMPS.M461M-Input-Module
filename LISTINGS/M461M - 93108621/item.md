@@ -19,8 +19,8 @@ According to Internet lore, the M460-series was developed to compete with the Ne
 
 These came out of a working television station console, and were maintained by technicians their whole lives. Serial numbers date these to having been made in 1977.
 
-![M461M - Input Module - 93108621 - 01.jpg](<M461M - Input Module - 93108621 - 01.jpg>)
-![M461M - Input Module - 93108621 - 02.jpg](<M461M - Input Module - 93108621 - 02.jpg>)
-![M461M - Input Module - 93108621 - 03.jpg](<M461M - Input Module - 93108621 - 03.jpg>)
-![M461M - Input Module - 93108621 - 04.jpg](<M461M - Input Module - 93108621 - 04.jpg>)
-![M461M - Input Module - 93108621 - 05.jpg](<M461M - Input Module - 93108621 - 05.jpg>)
+![M461M - Input Module - 93108621 - 01.jpg](<93108621 - 01.jpg>)
+![M461M - Input Module - 93108621 - 02.jpg](<93108621 - 02.jpg>)
+![M461M - Input Module - 93108621 - 03.jpg](<93108621 - 03.jpg>)
+![M461M - Input Module - 93108621 - 04.jpg](<93108621 - 04.jpg>)
+![M461M - Input Module - 93108621 - 05.jpg](<93108621 - 05.jpg>)
